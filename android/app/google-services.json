@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1044891337430",
+    "project_id": "aifapetrol",
+    "storage_bucket": "aifapetrol.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1044891337430:android:d69d637edb6bd39a12bf77",
+        "android_client_info": {
+          "package_name": "com.example.metabookspos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7s5FVR2EWzn5WKknIwyithKq8fuWOMlo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
